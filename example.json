@@ -1,0 +1,22 @@
+{
+  "steps": [
+    "view",
+    "cart",
+    "pay"
+  ],
+  "journeys": [
+    [
+      "view",
+      "cart",
+      "pay"
+    ],
+    [
+      "cart",
+      "view"
+    ],
+    [
+      "view",
+      "cart"
+    ]
+  ]
+}
